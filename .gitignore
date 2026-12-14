@@ -1,0 +1,44 @@
+# Keep the web application out of the model repository
+/studio/
+
+# Training data, model files and generated output
+/data/
+/runs/
+/weights/
+/samples/
+/build/
+/dist/
+*.pt
+*.npz
+*.bin
+*.log
+*.zip
+
+# Local tooling
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+
+# Local configuration and credentials
+.env
+.env.*
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*.kdbx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+credentials*
+secrets*
+.netrc
+.npmrc
